@@ -14,6 +14,7 @@ import com.example.demo.obligation.mapper.ObligationMapper;
 import com.example.demo.obligation.repository.ObligationRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+import lombok.RequiredArgsConstructor;
 
 import java.time.LocalDate;
 import java.util.List;
@@ -21,25 +22,20 @@ import java.util.Optional;
 import java.util.stream.Collectors;
 
 @Service
+@RequiredArgsConstructor
 public class AlertsService {
 
-    @Autowired
-    private ObligationRepository obligationRepository;
+    private final ObligationRepository obligationRepository;
 
-    @Autowired
-    private ObligationMapper obligationMapper;
+    private final ObligationMapper obligationMapper;
 
-    @Autowired
-    private HistoryRepository historyRepository;
+    private final HistoryRepository historyRepository;
 
-    @Autowired
-    private JobCategoryRepository jobCategoryRepository;
+    private final JobCategoryRepository jobCategoryRepository;
 
-    @Autowired
-    private EmployeeRepository employeeRepository;
+    private final EmployeeRepository employeeRepository;
 
-    @Autowired
-    private EmployeeService employeeService;
+    private final EmployeeService employeeService;
 
     public AlertsDto getAlerts() {
         List<Obligation> all = obligationRepository.findAll();
