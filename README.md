@@ -1,121 +1,104 @@
 # Company Obligation Tracker (COT)
 
-Gestionnaire de suivi des obligations d'entreprise avec une architecture robuste, sécurisée et évolutive. Ce projet est conçu pour automatiser le monitoring des engagements contractuels et financiers, tout en intégrant une gestion complète du capital humain.
+A company obligation management system built with a secure, scalable, and well-structured architecture. This project aims to automate the tracking of financial and contractual obligations while also providing employee and HR management features.
 
 ---
 
-## Vue d'Ensemble
+## Overview
 
-Le système **Company Obligation Tracker** est une solution "Backend-First" développée avec **Spring Boot 3**. Il permet à une organisation de centraliser, suivre et auditer l'ensemble de ses obligations envers des tiers, ses employés ou des organismes tiers. 
+**Company Obligation Tracker** is a web application developed using **Spring Boot 3**. It helps organizations manage, track, and review their obligations towards third parties, employees, and other organizations from one central system.
 
-L'approche modulaire et l'usage de bibliothèques modernes garantissent une maintenance simplifiée et une sécurité de niveau entreprise.
-
----
-
-## Caractéristiques Principales
-
-### 1. Suivi des Obligations
-- Cycle de vie complet des obligations (création, suivi, paiement, clôture).
-- Catégorisation intelligente et priorisation des échéances.
-- Statuts de paiement en temps réel.
-
-### 2. Gestion RH et Absences
-- Administration des employés et de leurs profils professionnels.
-- Suivi rigoureux des absences et impacts sur les obligations salariales.
-- Classification par catégories de métier.
-
-### 3. Monitoring et Alertes
-- Système d'alertes automatisé pour prévenir les retards.
-- Tableau de bord synthétique avec indicateurs de performance (KPIs).
-- Notifications basées sur la criticité des échéances.
-
-### 4. Sécurité et Audit
-- Authentification et Autorisation via **Spring Security**.
-- Échange de données sécurisé par **JSON Web Token (JWT)**.
-- Module **Historique** dédié à la traçabilité complète de chaque action utilisateur.
+The project follows a modular architecture and uses modern technologies to make the application easier to maintain, secure, and extend.
 
 ---
 
-## Stack Technique
+## Main Features
 
-| Composant | Technologie |
+### 1. Obligation Management
+- Manage the complete obligation lifecycle: creation, tracking, payment, and closure.
+- Organize obligations by category and priority.
+- Track payment statuses.
+
+### 2. Employee and Leave Management
+- Manage employees and their professional information.
+- Track employee absences and their impact on salary-related obligations.
+- Organize employees by job category.
+
+### 3. Monitoring and Notifications
+- Automatic alerts to help prevent missed deadlines.
+- Dashboard with key performance indicators (KPIs).
+- Notifications based on the importance and urgency of deadlines.
+
+### 4. Security and Audit
+- Authentication and authorization using **Spring Security**.
+- Secure data access using **JSON Web Tokens (JWT)**.
+- An **Activity History** module to track and record user actions.
+
+---
+
+## Technology Stack
+
+| Component | Technology |
 | :--- | :--- |
-| **Langage** | Java 17 |
-| **Framework Principal** | Spring Boot 3.2.3 |
-| **Sécurité** | Spring Security & JJWT (0.12.5) |
-| **Persistance des données** | Spring Data JPA / Hibernate |
-| **Base de Données** | PostgreSQL |
-| **Mapping d'Objets** | MapStruct 1.5.5 |
-| **Productivité** | Lombok |
-| **Validation** | Bean Validation (Hibernate Validator) |
-| **Tests Unitaires / Mock** | JUnit 5 & Mockito |
+| **Programming Language** | Java 17 |
+| **Main Framework** | Spring Boot 3.2.3 |
+| **Security** | Spring Security & JJWT (0.12.5) |
+| **Data Persistence** | Spring Data JPA / Hibernate |
+| **Database** | PostgreSQL |
+| **Object Mapping** | MapStruct 1.5.5 |
+| **Code Simplification** | Lombok |
+| **Data Validation** | Bean Validation (Hibernate Validator) |
+| **Testing** | JUnit 5 & Mockito |
 
 ---
 
-## Conception et Architecture
+## Installation and Setup
 
-Le projet repose sur une modélisation UML rigoureuse pour assurer la cohérence du domaine métier.
+### Requirements
+- Java JDK 17 or higher.
+- Maven 3.8 or higher.
+- PostgreSQL 14 or higher.
 
-### Diagramme des Cas d'Utilisation
-Ce diagramme illustre les interactions possibles entre les acteurs du système et les différentes fonctionnalités.
+### How to Run the Project
 
-![Diagramme de Cas d'Utilisation](demo/umls/COT-usecases-diagramme.jpg)
-
-### Diagramme de Classes
-Ce diagramme détaille la structure des données et les relations entre les entités (Obligation, Employé, Alerte, Historique).
-
-![Diagramme de Classes](demo/umls/Capture%20d’écran_29-3-2026_0133_miro.com.jpeg)
-
----
-
-## Installation et Configuration
-
-### Prérequis
-- Java JDK 17 ou supérieur.
-- Maven 3.8+.
-- PostgreSQL 14+.
-
-### Procédure de Lancement
-1. **Cloner le dépôt** :
+1. **Clone the repository:**
    ```bash
-   git clone [url-du-repo]
-   cd company-obligation-tracker/demo
+   git clone [repository-url]
+   cd company-obligation-tracker/cot
    ```
 
-2. **Configurer la base de données** :
-   Modifier le fichier `src/main/resources/application.properties` avec vos identifiants PostgreSQL :
+2. **Configure the database:**
+
+   Open `src/main/resources/application.properties` and update your PostgreSQL connection details:
+
    ```properties
-   spring.datasource.url=jdbc:postgresql://localhost:5432/nom_bdd
-   spring.datasource.username=votre_user
-   spring.datasource.password=votre_password
+   spring.datasource.url=jdbc:postgresql://localhost:5432/database_name
+   spring.datasource.username=your_username
+   spring.datasource.password=your_password
    ```
 
-3. **Compilation et Installation** :
+3. **Build the project:**
    ```bash
    mvn clean install
    ```
 
-4. **Exécution** :
+4. **Run the application:**
    ```bash
    mvn spring-boot:run
    ```
 
 ---
 
-## Qualité et Tests
+## Testing
 
-L'accent a été mis sur la fiabilité du code via une suite de tests unitaires et d'intégration utilisant Mockito pour le bouchonnage des services et JUnit 5 pour les assertions.
+The project includes unit and integration tests to help ensure code quality and reliability.
+
+- **JUnit 5** is used to write and run tests.
+- **Mockito** is used to mock dependencies and test services independently.
+
+To run the tests:
 
 ```bash
-# Pour exécuter les tests
 mvn test
 ```
 
----
-
-## Auteurs et Contributions
-
-Ce projet a été réalisé avec une attention particulière portée à la propreté du code (Clean Code) et au respect des principes SOLID. 
-
-> [!NOTE]  
-> Ce système de gestion des obligations est une solution extensible permettant d'ajouter de nouveaux types d'engagements ou de nouvelles intégrations tierces sans altérer le cœur de l'application.
