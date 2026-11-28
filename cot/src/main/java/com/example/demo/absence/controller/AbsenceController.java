@@ -7,16 +7,18 @@ import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
+import lombok.RequiredArgsConstructor;
 
 import java.util.List;
 import java.util.Map;
 
 @RestController
 @RequestMapping("/api/absences")
+@RequiredArgsConstructor
 public class AbsenceController {
 
-    @Autowired
-    private AbsenceService absenceService;
+
+    private final AbsenceService absenceService;
 
     @GetMapping
     @PreAuthorize("hasRole('ADMIN')")
