@@ -8,23 +8,18 @@ import com.example.demo.absence.repository.AbsenceRepository;
 import com.example.demo.user.repository.UserRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
-
+import lombok.RequiredArgsConstructor;
 import java.util.List;
 import java.util.stream.Collectors;
 
+
 @Service
+@RequiredArgsConstructor
 public class AbsenceService {
 
-    @Autowired
-    private AbsenceRepository absenceRepository;
+    private final AbsenceRepository absenceRepository;
 
-    @Autowired
-    private AbsenceMapper absenceMapper;
-
-    @Autowired
-    private UserRepository userRepository;
-
-
+    private final AbsenceMapper absenceMapper;
 
     public List<AbsenceDto> getAllAbsences() {
         return absenceRepository.findAll().stream()
