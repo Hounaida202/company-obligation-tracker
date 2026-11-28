@@ -6,23 +6,21 @@ import com.example.demo.obligation.dto.ObligationDto;
 import com.example.demo.obligation.entity.Obligation;
 import com.example.demo.obligation.mapper.ObligationMapper;
 import com.example.demo.obligation.repository.ObligationRepository;
-import org.springframework.beans.factory.annotation.Autowired;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
-
 import java.time.LocalDate;
 import java.util.List;
 import java.util.stream.Collectors;
 
 @Service
+@RequiredArgsConstructor
 public class ObligationService {
 
-    @Autowired
-    private ObligationRepository obligationRepository;
+    private final ObligationRepository obligationRepository;
 
-    @Autowired
-    private ObligationMapper obligationMapper;
-    @Autowired
-    private HistoryRepository historyRepository;
+    private final ObligationMapper obligationMapper;
+
+    private final HistoryRepository historyRepository;
 
     public List<ObligationDto> getAllObligations() {
         return obligationRepository.findAll().stream()
