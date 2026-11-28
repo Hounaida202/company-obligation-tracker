@@ -1,10 +1,10 @@
-package com.example.demo.abscence.service;
+package com.example.demo.absence.service;
 
 
-import com.example.demo.abscence.dto.AbsenceDto;
-import com.example.demo.abscence.entity.Absence;
-import com.example.demo.abscence.mapper.AbsenceMapper;
-import com.example.demo.abscence.repository.AbsenceRepository;
+import com.example.demo.absence.dto.AbsenceDto;
+import com.example.demo.absence.entity.Absence;
+import com.example.demo.absence.mapper.AbsenceMapper;
+import com.example.demo.absence.repository.AbsenceRepository;
 import com.example.demo.user.repository.UserRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;

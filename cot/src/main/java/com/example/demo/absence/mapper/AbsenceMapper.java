@@ -1,7 +1,7 @@
-package com.example.demo.abscence.mapper;
+package com.example.demo.absence.mapper;
 
-import com.example.demo.abscence.dto.AbsenceDto;
-import com.example.demo.abscence.entity.Absence;
+import com.example.demo.absence.dto.AbsenceDto;
+import com.example.demo.absence.entity.Absence;
 import org.mapstruct.Mapper;
 
 @Mapper(componentModel = "spring")

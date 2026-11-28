@@ -1,6 +1,6 @@
-package com.example.demo.abscence.repository;
+package com.example.demo.absence.repository;
 
-import com.example.demo.abscence.entity.Absence;
+import com.example.demo.absence.entity.Absence;
 import org.springframework.data.jpa.repository.JpaRepository;
 import java.util.List;
 

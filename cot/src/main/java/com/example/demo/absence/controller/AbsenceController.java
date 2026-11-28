@@ -1,8 +1,8 @@
-package com.example.demo.abscence.controller;
+package com.example.demo.absence.controller;
 
 
-import com.example.demo.abscence.dto.AbsenceDto;
-import com.example.demo.abscence.service.AbsenceService;
+import com.example.demo.absence.dto.AbsenceDto;
+import com.example.demo.absence.service.AbsenceService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.access.prepost.PreAuthorize;

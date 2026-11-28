@@ -1,4 +1,4 @@
-package com.example.demo.abscence.dto;
+package com.example.demo.absence.dto;
 
 import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotNull;

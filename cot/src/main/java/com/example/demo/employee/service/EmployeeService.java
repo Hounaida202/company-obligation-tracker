@@ -1,7 +1,7 @@
 package com.example.demo.employee.service;
 
-import com.example.demo.abscence.entity.Absence;
-import com.example.demo.abscence.repository.AbsenceRepository;
+import com.example.demo.absence.entity.Absence;
+import com.example.demo.absence.repository.AbsenceRepository;
 import com.example.demo.employee.dto.EmployeeDto;
 import com.example.demo.employee.dto.EmployeeSalaryDto;
 import com.example.demo.employee.entity.Employee;

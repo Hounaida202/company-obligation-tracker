@@ -1,4 +1,4 @@
-package com.example.demo.abscence.entity;
+package com.example.demo.absence.entity;
 
 import jakarta.persistence.*;
 import lombok.*;
